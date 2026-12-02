@@ -87,7 +87,7 @@
     "@testing-library/react": "16.3.3",
     "@testing-library/user-event": "14.6.13",
     "@types/prismjs": "1.26.6",
-    "@types/react": "18.3.31",
+    "@types/react": "18.3.32",
     "@types/react-dom": "18.3.7",
     "@vitest/eslint-plugin": "1.6.28",
     "@vitest/ui": "4.1.12",
