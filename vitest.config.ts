@@ -15,11 +15,4 @@ export default defineConfig({
 			},
 		},
 	},
-	ssr: {
-		// SSR configuration for handling Radix UI packages during testing
-		// Radix UI uses advanced ESM-only packages that can cause module resolution issues
-		// in test environments. By marking them as noExternal, Vitest bundles these packages
-		// properly instead of treating them as external dependencies.
-		noExternal: [/@radix-ui\/.*/],
-	},
 });
