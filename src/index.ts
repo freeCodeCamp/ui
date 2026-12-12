@@ -24,7 +24,16 @@ export { PrismFormatted } from "./prism-formatted";
 export { Row } from "./row";
 export { Spacer } from "./spacer";
 export { Table } from "./table";
-export { Tabs, TabsList, TabsTrigger, TabsContent } from "./tabs";
+export {
+	Tabs,
+	TabsList,
+	TabsTrigger,
+	TabsContent,
+	type TabsProps,
+	type TabsListProps,
+	type TabsTriggerProps,
+	type TabsContentProps,
+} from "./tabs";
 export { Quiz, useQuiz, type UseQuizResult, type UseQuizProps } from "./quiz";
 export { QuizQuestion } from "./quiz-question";
 
