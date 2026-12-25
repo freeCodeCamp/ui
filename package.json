@@ -69,8 +69,8 @@
     "react-dom": "^18.0.0 || ^19.0.0"
   },
   "devDependencies": {
-    "@babel/core": "7.29.19",
-    "@babel/preset-env": "7.29.17",
+    "@babel/core": "7.29.21",
+    "@babel/preset-env": "7.29.20",
     "@babel/preset-react": "7.29.17",
     "@babel/preset-typescript": "7.29.17",
     "@eslint/js": "9.39.5",
