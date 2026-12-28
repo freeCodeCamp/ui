@@ -116,7 +116,7 @@
     "tsx": "4.23.16",
     "typescript": "5.9.3",
     "typescript-eslint": "8.76.0",
-    "vite": "8.4.4",
+    "vite": "8.4.5",
     "vitest": "4.1.12"
   },
   "keywords": [
