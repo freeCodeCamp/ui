@@ -49,6 +49,26 @@ const ControlledQuiz = ({ disabled, required }: Partial<QuizProps<number>>) => {
 };
 
 describe("<Quiz />", () => {
+	it("returns focus to the selected answer when tabbing back from the next question", async () => {
+		const user = userEvent.setup();
+		render(<ControlledQuiz />);
+
+		const [first, second] = screen.getAllByRole("radiogroup");
+		const options = within(first).getAllByRole("radio");
+		await user.tab();
+		expect(options[0]).toHaveFocus();
+
+		await user.keyboard("{ArrowDown}");
+		expect(options[1]).toHaveFocus();
+		expect(options[1]).toBeChecked();
+
+		await user.tab();
+		expect(within(second).getAllByRole("radio")[0]).toHaveFocus();
+		await user.tab({ shift: true });
+		expect(options[1]).toHaveFocus();
+		expect(options[1]).toBeChecked();
+	});
+
 	it("should render as list", () => {
 		render(<ControlledQuiz />);
 
