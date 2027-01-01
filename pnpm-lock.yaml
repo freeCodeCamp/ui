@@ -198,8 +198,8 @@ importers:
         specifier: 1.7.19
         version: 1.7.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-tabs':
-        specifier: 1.2.6
-        version: 1.2.6(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 1.2.7
+        version: 1.2.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       babel-plugin-prismjs:
         specifier: 2.1.0
         version: 2.1.0(prismjs@1.30.0)
@@ -1512,8 +1512,8 @@ packages:
   '@polka/url@1.0.0-next.29':
     resolution: {integrity: sha512-wwQAWhWSuHaag8c4q/KN/vCoeOJYshAIvMQwD4GpSb3OiZklFfvAgmj0VCBBImRpuF/aFgIRzllXlVX93Jevww==}
 
-  '@radix-ui/react-collection@1.2.4':
-    resolution: {integrity: sha512-bBU82C4p/W2L7+Cvd7oNfphJkEH10+4VrvEUfCdeBUz30uKkSd/H76wfv5+o0433Pgd0LEgU9EBsDGcaLk6ijA==}
+  '@radix-ui/react-collection@1.2.5':
+    resolution: {integrity: sha512-3GYoc+4U5NENwUC/e1YS8dIzJJk1mepW+h29v5Ali5WXPZi6lkI4WUZYV5gh4uAE7O9m+ytn1lwtSIF8g0HYBA==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1552,8 +1552,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-id@1.1.7':
-    resolution: {integrity: sha512-ICEg/x/GDpc8SP9eG2ToFr9Ah9FWP6hUUwdmFwV4Hal+ZThoC5jjfruWMt17T9RJXnRxDajoJKR+D+f/xplgkQ==}
+  '@radix-ui/react-id@1.1.8':
+    resolution: {integrity: sha512-IXmKHCX01hFv9Bm+dwH6RDqfga9w9W16x4G30jdrxLLJxtE0vVktmXoYekBihtJiDB/vHMv43C6FeIumr+dj+A==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
@@ -1561,21 +1561,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-presence@1.1.15':
-    resolution: {integrity: sha512-Dafy9Bwk5FunY//hhwzesMDEcxHJhih0I3JNNutxEmSUj60sm+J6nsxLB071LY34n0n9J+F5khxuLUU2VJ40MQ==}
-    peerDependencies:
-      '@types/react': '*'
-      '@types/react-dom': '*'
-      react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
-      react-dom: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
-    peerDependenciesMeta:
-      '@types/react':
-        optional: true
-      '@types/react-dom':
-        optional: true
-
-  '@radix-ui/react-primitive@2.2.4':
-    resolution: {integrity: sha512-Q5UwgP/iJhukWCtm4w2X7TdpecryJe8cEybAFf3bceXZX06sLECO21ekOeZJlFsVEE5lKC3p8av8t/06nH+a8Q==}
+  '@radix-ui/react-presence@1.1.16':
+    resolution: {integrity: sha512-ixGk9dpBeEeF0hYBqGG/fKKfasX8ue28lAuhDfH3wO3kI8j6aIImMu/dxDU6sZ6ab47fCOamHSV0DA9AEYHcFg==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1587,8 +1574,8 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@radix-ui/react-roving-focus@1.2.6':
-    resolution: {integrity: sha512-Prt9aTGsmgtTnpx/K2i2kzjNIrn7S4FQJi/TqHkG9s8xxNXFEAKTH3tNkcK2zoww1avePFAYmKT8c9oukwhLlg==}
+  '@radix-ui/react-primitive@2.2.5':
+    resolution: {integrity: sha512-Emnwmevqx6qqxHxoabkHHvTWYIP8y+miR8JcNid49jWgK9j3ZaRWNT4Dq4gvzG2r8bnavckcSei9zemyBoMvFQ==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1600,17 +1587,8 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@radix-ui/react-slot@1.5.4':
-    resolution: {integrity: sha512-S6syyy1ZBPCbkySPhdIPZ+3KrtQbghub6CE8tqioQr91yp7plc14vmv3tz28JPQrVk1mMxu24ypfFQCT5u1tIg==}
-    peerDependencies:
-      '@types/react': '*'
-      react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
-    peerDependenciesMeta:
-      '@types/react':
-        optional: true
-
-  '@radix-ui/react-tabs@1.2.6':
-    resolution: {integrity: sha512-1PpxGhM5tZ6dJqG658CvoYdNOq+wv3FGG7H3s+n/sFbYomfx+0roytuVkRhAosR6FLtp6nUXtc7VzF+Ur0LadA==}
+  '@radix-ui/react-roving-focus@1.3.0':
+    resolution: {integrity: sha512-m2CD8feWhxMZirKuZaKB2riTpDLOWppTcwyNU8k8oxVcjS4GL6qlQji9Ux2ynnbDvX5TYZ405+NsHCEp8lED5Q==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -1622,8 +1600,8 @@ packages:
       '@types/react-dom':
         optional: true
 
-  '@radix-ui/react-use-callback-ref@1.1.7':
-    resolution: {integrity: sha512-wu6l4yZ2EFm4UVmBs0yD2yYsvT1n/cOV2t3RBO72qO76DsQOJFobsAGA1yocMN4dYPTvm6Qr6FR2aiu+uxl4Tg==}
+  '@radix-ui/react-slot@1.5.5':
+    resolution: {integrity: sha512-WSboXQ2g6JbF1FlD3bATuRGh5Q7J0Z3jb8I3greNOLc5gb+VngdM3P2iySxOdwLByOACuPpQJd3fsa2lVmbDJQ==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
@@ -1631,8 +1609,21 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-use-controllable-state@1.3.4':
-    resolution: {integrity: sha512-XdX6TtG8LuSpRZ75rYPGA4TYsbzLumT6pmyc7TF3Bv8CroWeYpeYRoVWCx+MzzGn1RHp4h0kV6xkfCVle1zHmw==}
+  '@radix-ui/react-tabs@1.2.7':
+    resolution: {integrity: sha512-KtUDQtCe2/7yuWfoUrF7oYhxSrAqcpEqQH12PjCF4ifCpt1DP8+r/1+cgnWlnURzwICl4wteT1nUsFOLbcxzNg==}
+    peerDependencies:
+      '@types/react': '*'
+      '@types/react-dom': '*'
+      react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
+      react-dom: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      '@types/react-dom':
+        optional: true
+
+  '@radix-ui/react-use-callback-ref@1.1.8':
+    resolution: {integrity: sha512-CRLXKQ2hDjVg5EgB9NkrN8n4Rd/8/gy0ucfmfZsjwei8TzwFJbJvABofV/hb3KgO9S3qoGQuVKG6ONAoPWuOcQ==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
@@ -1640,8 +1631,17 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-use-effect-event@0.0.7':
-    resolution: {integrity: sha512-ucPbzze8BOWZrh+N1HvqRcBpW5YfL3msKyiySJErjAhPV1AwjyxTDlK27TymXoiSDlQ/AoHGUmDwMTjo6gGQdw==}
+  '@radix-ui/react-use-controllable-state@1.3.5':
+    resolution: {integrity: sha512-8oDl/rFTTdVLzBsl3kNSZl1k2aJQjtaIqF9e3wCnKmFKnqsAdEO92WjbIMkPfxEAKqMbi+3sPiVLtvsghjdYOw==}
+    peerDependencies:
+      '@types/react': '*'
+      react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+
+  '@radix-ui/react-use-effect-event@0.0.8':
+    resolution: {integrity: sha512-9+P/gvrOsm4k1OWZEwBYcUAHbV/zS1Blu64UV+ofc2ukGy2eWgrKevH0xz2aVGkCSSyfU3r0Abz9kVL/0XrFWQ==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
@@ -1658,8 +1658,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-use-layout-effect@1.1.6':
-    resolution: {integrity: sha512-mnR6QNdzRgmbQdGUqsX87EfKC+4xYwrOJcRNAJB8P4GrNOPBovLC+0RNqYCsKY9wVy2UklIL+dnqR9g3WBEMDQ==}
+  '@radix-ui/react-use-layout-effect@1.1.7':
+    resolution: {integrity: sha512-YNjRZYsnDCoCS/wSe525ZxHiOsToVn514f5kwvLO/QGF4G6ZJxIC11GyjPZyEeBjwpdp5mWVZv1NU32Nh6d6cg==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
@@ -1667,8 +1667,8 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/utils@0.0.6':
-    resolution: {integrity: sha512-gfiIWTTtCgsc9NdT89uJy7FVFpWQrmDUkhM1sPrT4t3EXuNTUzUH7g2HoLm3VH8IMOFoBCQ6E5bM8UMtIl+vzQ==}
+  '@radix-ui/utils@0.0.7':
+    resolution: {integrity: sha512-E3fCkgsyahfkzGT9yUm2ZnY1lniOTxWnQdFRTIF/0gjmYMc4CbhhrqSXtUd5vI0Q36SiDsinqXgVtzM7u34x7A==}
     peerDependencies:
       '@types/react': '*'
       '@types/react-dom': '*'
@@ -6125,13 +6125,13 @@ snapshots:
 
   '@polka/url@1.0.0-next.29': {}
 
-  '@radix-ui/react-collection@1.2.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-collection@1.2.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-compose-refs': 1.1.7(@types/react@18.3.33)(react@19.3.1)
       '@radix-ui/react-context': 1.3.2(@types/react@18.3.33)(react@19.3.1)
-      '@radix-ui/react-primitive': 2.2.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-slot': 1.5.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@18.3.33)(react@19.3.1)
+      '@radix-ui/react-primitive': 2.2.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-slot': 1.5.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-use-layout-effect': 1.1.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
@@ -6156,54 +6156,58 @@ snapshots:
     optionalDependencies:
       '@types/react': 18.3.33
 
-  '@radix-ui/react-id@1.1.7(@types/react@18.3.33)(react@19.3.1)':
+  '@radix-ui/react-id@1.1.8(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@18.3.33)(react@19.3.1)
+      '@radix-ui/react-use-layout-effect': 1.1.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
       '@types/react': 18.3.33
+    transitivePeerDependencies:
+      - '@types/react-dom'
+      - react-dom
 
-  '@radix-ui/react-presence@1.1.15(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-presence@1.1.16(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@18.3.33)(react@19.3.1)
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-    optionalDependencies:
-      '@types/react': 18.3.33
-      '@types/react-dom': 18.3.7(@types/react@18.3.33)
-
-  '@radix-ui/react-primitive@2.2.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      '@radix-ui/react-slot': 1.5.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-use-layout-effect': 1.1.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/utils': 0.0.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
       '@types/react': 18.3.33
       '@types/react-dom': 18.3.7(@types/react@18.3.33)
 
-  '@radix-ui/react-roving-focus@1.2.6(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-primitive@2.2.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@radix-ui/react-collection': 1.2.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-slot': 1.5.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+    optionalDependencies:
+      '@types/react': 18.3.33
+      '@types/react-dom': 18.3.7(@types/react@18.3.33)
+
+  '@radix-ui/react-roving-focus@1.3.0(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@radix-ui/react-collection': 1.2.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-compose-refs': 1.1.7(@types/react@18.3.33)(react@19.3.1)
       '@radix-ui/react-context': 1.3.2(@types/react@18.3.33)(react@19.3.1)
       '@radix-ui/react-direction': 1.2.2(@types/react@18.3.33)(react@19.3.1)
-      '@radix-ui/react-id': 1.1.7(@types/react@18.3.33)(react@19.3.1)
-      '@radix-ui/react-primitive': 2.2.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-use-callback-ref': 1.1.7(@types/react@18.3.33)(react@19.3.1)
-      '@radix-ui/react-use-controllable-state': 1.3.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-id': 1.1.8(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-primitive': 2.2.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-use-callback-ref': 1.1.8(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-use-controllable-state': 1.3.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-use-is-hydrated': 0.1.5(@types/react@18.3.33)(react@19.3.1)
-      '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@18.3.33)(react@19.3.1)
-      '@radix-ui/utils': 0.0.6(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-use-layout-effect': 1.1.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/utils': 0.0.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
       '@types/react': 18.3.33
       '@types/react-dom': 18.3.7(@types/react@18.3.33)
 
-  '@radix-ui/react-slot@1.5.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-slot@1.5.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-compose-refs': 1.1.7(@types/react@18.3.33)(react@19.3.1)
-      '@radix-ui/utils': 0.0.6(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/utils': 0.0.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
       '@types/react': 18.3.33
@@ -6211,34 +6215,25 @@ snapshots:
       - '@types/react-dom'
       - react-dom
 
-  '@radix-ui/react-tabs@1.2.6(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/react-tabs@1.2.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@radix-ui/react-context': 1.3.2(@types/react@18.3.33)(react@19.3.1)
       '@radix-ui/react-direction': 1.2.2(@types/react@18.3.33)(react@19.3.1)
-      '@radix-ui/react-id': 1.1.7(@types/react@18.3.33)(react@19.3.1)
-      '@radix-ui/react-presence': 1.1.15(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-primitive': 2.2.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-roving-focus': 1.2.6(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-use-controllable-state': 1.3.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/utils': 0.0.6(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-id': 1.1.8(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-presence': 1.1.16(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-primitive': 2.2.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-roving-focus': 1.3.0(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-use-controllable-state': 1.3.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/utils': 0.0.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
       '@types/react': 18.3.33
       '@types/react-dom': 18.3.7(@types/react@18.3.33)
 
-  '@radix-ui/react-use-callback-ref@1.1.7(@types/react@18.3.33)(react@19.3.1)':
+  '@radix-ui/react-use-callback-ref@1.1.8(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@18.3.33)(react@19.3.1)
-      react: 19.3.1
-    optionalDependencies:
-      '@types/react': 18.3.33
-
-  '@radix-ui/react-use-controllable-state@1.3.4(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      '@radix-ui/react-use-effect-event': 0.0.7(@types/react@18.3.33)(react@19.3.1)
-      '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@18.3.33)(react@19.3.1)
-      '@radix-ui/utils': 0.0.6(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-use-layout-effect': 1.1.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
       '@types/react': 18.3.33
@@ -6246,12 +6241,27 @@ snapshots:
       - '@types/react-dom'
       - react-dom
 
-  '@radix-ui/react-use-effect-event@0.0.7(@types/react@18.3.33)(react@19.3.1)':
+  '@radix-ui/react-use-controllable-state@1.3.5(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@radix-ui/react-use-layout-effect': 1.1.6(@types/react@18.3.33)(react@19.3.1)
+      '@radix-ui/react-use-effect-event': 0.0.8(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/react-use-layout-effect': 1.1.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@radix-ui/utils': 0.0.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
       '@types/react': 18.3.33
+    transitivePeerDependencies:
+      - '@types/react-dom'
+      - react-dom
+
+  '@radix-ui/react-use-effect-event@0.0.8(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    dependencies:
+      '@radix-ui/react-use-layout-effect': 1.1.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react: 19.3.1
+    optionalDependencies:
+      '@types/react': 18.3.33
+    transitivePeerDependencies:
+      - '@types/react-dom'
+      - react-dom
 
   '@radix-ui/react-use-is-hydrated@0.1.5(@types/react@18.3.33)(react@19.3.1)':
     dependencies:
@@ -6259,13 +6269,17 @@ snapshots:
     optionalDependencies:
       '@types/react': 18.3.33
 
-  '@radix-ui/react-use-layout-effect@1.1.6(@types/react@18.3.33)(react@19.3.1)':
+  '@radix-ui/react-use-layout-effect@1.1.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
+      '@radix-ui/utils': 0.0.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
       '@types/react': 18.3.33
+    transitivePeerDependencies:
+      - '@types/react-dom'
+      - react-dom
 
-  '@radix-ui/utils@0.0.6(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@radix-ui/utils@0.0.7(@types/react-dom@18.3.7(@types/react@18.3.33))(@types/react@18.3.33)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     optionalDependencies:
       '@types/react': 18.3.33
       '@types/react-dom': 18.3.7(@types/react@18.3.33)
