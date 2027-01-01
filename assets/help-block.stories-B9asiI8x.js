@@ -1,0 +1,5 @@
+import{a,n}from"./rolldown-runtime-Dxh6kD9_.js";import{U as o,n as i,r}from"./iframe-CRWsJdvf.js";import{r as e,t}from"./form-group-CFi0ylDp.js";var s,c,l,u;function d(){return(d=n((()=>{s=a(o()),e(),c=`block mt-1 mb-2`,l={success:`text-background-info`,warning:`text-background-warning`,error:`text-background-danger`},u=s.forwardRef(({className:a,children:n,...o},i)=>{let{validationState:r}=s.useContext(t),e=r?l[r]:`text-foreground-quaternary`,u=[a,c,e].join(` `);return s.createElement(`span`,{ref:i,"data-testid":`help-block`,className:u,...o},n)}),u.displayName=`HelpBlock`,u.__docgenInfo={description:``,methods:[],displayName:`HelpBlock`}})))()}var f,p,m;function h(){return(h=n((()=>{i(),d(),f=r.meta({title:`Components/HelpBlock`,component:u,tags:[`autodocs`],parameters:{controls:{include:[`className`,`children`]}}}),p=f.story({args:{children:`This is a HelpBlock`}}),m=[`Default`],p.input.parameters={...p.input.parameters,docs:{...p.input.parameters?.docs,source:{originalSource:`meta.story({
+  args: {
+    children: "This is a HelpBlock"
+  }
+})`,...p.input.parameters?.docs?.source}}}})))()}h();export{p as Default,m as __namedExportsOrder,f as default};
